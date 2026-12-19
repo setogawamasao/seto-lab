@@ -2,7 +2,6 @@ const path = require("path");
 const MiniCssExtractPlugin = require("mini-css-extract-plugin");
 const HtmlWebpackPlugin = require("html-webpack-plugin");
 const { CleanWebpackPlugin } = require("clean-webpack-plugin");
-const CnameWebpackPlugin = require("cname-webpack-plugin");
 
 module.exports = {
   mode: "development",
@@ -92,8 +91,5 @@ module.exports = {
       filename: "arpr.html",
     }),
     new CleanWebpackPlugin(),
-    new CnameWebpackPlugin({
-      domain: "seto-lab.com",
-    }),
   ],
 };
